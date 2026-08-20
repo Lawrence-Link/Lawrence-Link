@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Lawrence Link
 
-<!--
-**Lawrence-Link/Lawrence-Link** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Embedded developer and electronics enthusiast. I build enjoyable hardware, resource-conscious interfaces, and the tools around them.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [PixelUI](https://github.com/Lawrence-Link/PixelUI) - a monochrome embedded UI framework based on U8g2
+- [Geiger Counter V3](https://github.com/Lawrence-Link/Geiger-Counter-V3) - an ESP32-C6 Geiger counter powered by PixelUI
+- [U8G2 Emulator](https://github.com/Lawrence-Link/U8G2-Emulator) - a Qt-based desktop compatibility layer for U8g2
+- [AD9833-SignalGen](https://github.com/Lawrence-Link/AD9833-SignalGen) - Signal generator based on the AD9833.
+
+`C/C++` `ESP32` `AVR` `Embedded UI` `Hardware Design`
+
+[Website](https://Linknotfound.xyz) · [X](https://twitter.com/linkalreadytake)
